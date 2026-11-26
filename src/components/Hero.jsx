@@ -107,7 +107,7 @@ export default function Hero() {
           </motion.a>
 
           <motion.a
-            href="/CV.pdf"
+            href="/CV_Ibrahima_Ndoye_int.pdf"
             download
             className="btn-ghost"
             whileHover={{ scale: 1.05, y: -3 }}
