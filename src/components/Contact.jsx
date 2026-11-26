@@ -1,4 +1,41 @@
+import { useState } from "react";
+import emailjs from "@emailjs/browser";
+
+const EMAILJS_PUBLIC_KEY = "JdGCocQupBXgyvnwt";
+const EMAILJS_SERVICE_ID = "service_89zta5u";
+const EMAILJS_TEMPLATE_ID = "template_7amlvhm";
+
 export default function Contact() {
+  const [status, setStatus] = useState("idle"); // idle | sending | sent | error
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (status === "sending") return;
+
+    const form = e.target;
+    const fd = new FormData(form);
+    const data = {
+      from_name: fd.get("name"),
+      from_email: fd.get("email"),
+      message: fd.get("message"),
+    };
+
+    setStatus("sending");
+    try {
+      await emailjs.send(
+        EMAILJS_SERVICE_ID,
+        EMAILJS_TEMPLATE_ID,
+        data,
+        EMAILJS_PUBLIC_KEY
+      );
+      setStatus("sent");
+      form.reset();
+      setTimeout(() => setStatus("idle"), 4000);
+    } catch {
+      setStatus("error");
+    }
+  };
+
   return (
     <section id="contact">
       <div className="section-label reveal">
@@ -152,8 +189,7 @@ export default function Contact() {
 
         {/* FORMULAIRE */}
         <form
-          action="https://formsubmit.co/iboupapi95@gmail.com"
-          method="POST"
+          onSubmit={handleSubmit}
           className="contact-form reveal"
         >
 
@@ -192,12 +228,22 @@ export default function Contact() {
           <button
             type="submit"
             className="btn-primary"
+            disabled={status === "sending"}
             style={{
               width: "100%",
               justifyContent: "center",
+              opacity: status === "sending" ? 0.6 : 1,
             }}
           >
-            <span>Envoyer le message</span>
+            <span>
+              {status === "sending"
+                ? "Envoi en cours…"
+                : status === "sent"
+                  ? "Message envoyé ✓"
+                  : status === "error"
+                    ? "Erreur — réessayez"
+                    : "Envoyer le message"}
+            </span>
           </button>
 
         </form>
