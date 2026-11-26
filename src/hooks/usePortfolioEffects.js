@@ -72,39 +72,14 @@ export default function usePortfolioEffects() {
     if (name) name.addEventListener("mouseenter", handleGlitch);
 
     // =========================
-    // CUSTOM CURSOR
+    // NAVBAR SHADOW ON SCROLL
     // =========================
-    const cursor = document.getElementById("cursor");
-    const ring = document.getElementById("cursorRing");
-    let rafId;
-    let running = false;
-
-    const handleMouseMove = (e) => {
-      mx = e.clientX;
-      my = e.clientY;
-      cursor.style.transform = `translate(${mx - 6}px, ${my - 6}px)`;
-      if (!running) {
-        running = true;
-        animateRing();
-      }
+    const nav = document.querySelector("nav");
+    const handleScroll = () => {
+      nav?.classList.toggle("nav-scrolled", window.scrollY > 10);
     };
-
-    let mx = 0;
-    let my = 0;
-    let rx = 0;
-    let ry = 0;
-
-    function animateRing() {
-      rx += (mx - rx) * 0.12;
-      ry += (my - ry) * 0.12;
-      ring.style.transform = `translate(${rx - 18}px, ${ry - 18}px)`;
-      rafId = requestAnimationFrame(animateRing);
-    }
-
-    const finePointer = window.matchMedia("(pointer: fine)");
-    if (cursor && ring && finePointer.matches) {
-      document.addEventListener("mousemove", handleMouseMove);
-    }
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
 
     // cleanup
     return () => {
@@ -113,8 +88,7 @@ export default function usePortfolioEffects() {
       statContainers.forEach((el) => counterObs.unobserve(el));
       if (name) name.removeEventListener("mouseenter", handleGlitch);
       clearTimeout(glitchTimeout);
-      document.removeEventListener("mousemove", handleMouseMove);
-      cancelAnimationFrame(rafId);
+      window.removeEventListener("scroll", handleScroll);
     };
   }, []);
 }

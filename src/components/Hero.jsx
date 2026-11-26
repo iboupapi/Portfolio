@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 import profile from "../assets/imgXelcomTour.webp";
 
 const words = [
-  "Backend Node.js & NestJS",
-  "Frontend React",
-  "API REST sécurisées",
-  "Data · Python & Power BI",
+  "Java / Spring Boot",
+  "React / TypeScript",
+  "Node.js / NestJS",
+  "Data · Python & IA",
 ];
 
 export default function Hero() {
@@ -55,7 +55,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.5 }}
         >
-          Développeur{" "}
+          Développeur Full-Stack{" "}
           <span className="word-carousel" aria-label={words.join(", ")}>
             <span className="word-fade-top" aria-hidden="true" />
             <span className="word-track" aria-hidden="true">
@@ -74,10 +74,11 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.7 }}
         >
-          Je conçois des produits web de bout en bout : backend robuste
-          (Node.js, Java/Spring Boot), interfaces soignées (React, Angular)
-          et données exploitables (Python, Power BI). Basé à Dakar,
-          j'interviens sur des projets réels — du prototype à la production.
+          Je conçois des solutions numériques de bout en bout :
+          backend Java / Spring Boot &amp; Node.js, interfaces React,
+          Angular &amp; TypeScript, et pipelines data &amp; IA
+          (Python, Power BI). Basé à Dakar, je développe sur des
+          projets réels — du prototype à la production.
         </motion.p>
 
         {/* CTA */}

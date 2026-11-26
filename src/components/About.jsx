@@ -18,40 +18,46 @@ export default function About() {
             <div className="about-text">
 
               <p>
-                Développeur Full Stack passionné, spécialisé en{" "}
+                Développeur informatique polyvalent, je participe à
+                toutes les étapes du cycle de développement : de
+                l'analyse des besoins à la conception, au
+                développement et au déploiement d'applications.
+                Je combine formation académique, expérience
+                professionnelle et projets pratiques pour concevoir
+                des solutions fiables, évolutives et adaptées aux
+                besoins.
+              </p>
+
+              <p>
+                Ma stack principale :{" "}
                 <strong style={{ color: "var(--accent)" }}>
-                  Node.js, Express & React
-                </strong>.
-                {" "}Je conçois des API REST performantes et sécurisées,
-                des interfaces modernes, et des pipelines de données.
-                Je pratique également le{" "}
-                <strong style={{ color: "var(--accent2)" }}>
-                  Data Analytics
+                  Java / Spring Boot &amp; Node.js / NestJS
                 </strong>{" "}
-                depuis 5 mois.
-              </p>
-
-              <p>
-                Actuellement en Licence 3 à l'
-                <strong style={{ color: "var(--accent2)" }}>
-                  UN-CHK (Dakar)
-                </strong>,
-                {" "}je développe des applications web réelles afin
-                de renforcer mes compétences et ma maîtrise du
-                développement full stack.
-              </p>
-
-              <p>
-                Participant au{" "}
+                côté backend,{" "}
                 <strong style={{ color: "var(--accent)" }}>
-                  MIABE Hackathon 2025
-                </strong>
-                {" "}et ancien de la{" "}
+                  React, Angular &amp; TypeScript
+                </strong>{" "}
+                côté frontend, et{" "}
                 <strong style={{ color: "var(--accent2)" }}>
-                  Zone01 Dakar
+                  Python, Power BI &amp; IA
+                </strong>{" "}
+                pour la data. Je suis également{" "}
+                <strong style={{ color: "var(--accent2)" }}>
+                  alternant Data Analyste &amp; IA
+                </strong>{" "}
+                et curieux par nature — je me forme en continu.
+              </p>
+
+              <p>
+                Basé à{" "}
+                <strong style={{ color: "var(--accent)" }}>
+                  Dakar
                 </strong>,
-                {" "}j'ai l'habitude de travailler sous pression
-                et en équipe.
+                {" "}je travaille sur des applications réelles —
+                du moteur de workflow du Ministère de la Fonction
+                publique aux plateformes étudiantes de l'UN-CHK —
+                avec l'habitude de livrer en équipe et sous
+                pression.
               </p>
 
             </div>
@@ -59,7 +65,7 @@ export default function About() {
             <div className="about-stats">
 
               <div className="stat-card">
-                <div className="stat-num">5</div>
+                <div className="stat-num">6</div>
                 <div className="stat-label">
                   Projets livrés
                 </div>
@@ -73,16 +79,16 @@ export default function About() {
               </div>
 
               <div className="stat-card">
-                <div className="stat-num">2</div>
+                <div className="stat-num">3</div>
                 <div className="stat-label">
-                  Années d'expérience
+                  Expériences pro
                 </div>
               </div>
 
               <div className="stat-card">
-                <div className="stat-num">3</div>
+                <div className="stat-num">6</div>
                 <div className="stat-label">
-                  Expériences pro
+                  Certifications
                 </div>
               </div>
 
@@ -112,7 +118,7 @@ export default function About() {
               </span>
 
               <span className="info-val">
-                Full Stack · Node.js · React · API REST
+                Full-Stack · Java/Spring Boot · React · Data &amp; IA
               </span>
             </div>
 

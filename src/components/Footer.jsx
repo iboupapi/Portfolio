@@ -8,7 +8,7 @@ const Footer = () => {
         {/* Nom / Brand */}
         <div className="footer-brand">
           <h3>IN</h3>
-          <p>Développeur Web & Créateur d'expériences digitales</p>
+          <p>Développeur Full-Stack & Data — Dakar, Sénégal</p>
         </div>
 
         {/* Navigation rapide */}

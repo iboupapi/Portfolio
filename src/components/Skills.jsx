@@ -11,61 +11,64 @@ import {
 export default function Skills() {
   const skillGroups = [
     {
-      icon: <Code2 size={28} />,
-      title: "Frontend",
-      skills: [
-        "React",
-        "JavaScript",
-        "HTML5",
-        "CSS3",
-        "Tailwind",
-        "Responsive Design"
-      ]
-    },
-    {
       icon: <Server size={28} />,
       title: "Backend",
       skills: [
+        "Java",
+        "Spring Boot",
         "Node.js",
         "Express",
         "NestJS",
         "Django",
-        "REST API",
-        "Authentication",
-        "JWT"
+        "Laravel"
       ]
     },
     {
       icon: <Database size={28} />,
-      title: "Database",
+      title: "API & Données",
       skills: [
-        "PostgreSQL",
-        "MongoDB",
+        "REST API",
+        "JWT Auth",
         "MySQL",
-        "Prisma",
-        "Mongoose"
+        "PostgreSQL",
+        "Database Design",
+        "Prisma"
+      ]
+    },
+    {
+      icon: <Code2 size={28} />,
+      title: "Frontend",
+      skills: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Angular",
+        "Tailwind CSS"
       ]
     },
     {
       icon: <BrainCircuit size={28} />,
-      title: "Data Analytics",
+      title: "Data & IA",
       skills: [
         "Python",
-        "Pandas",
-        "NumPy",
-        "Matplotlib",
-        "Streamlit"
+        "Analyse de données",
+        "Intelligence Artificielle",
+        "Power BI",
+        "RAG",
+        "Web Scraping"
       ]
     },
     {
       icon: <GitBranch size={28} />,
-      title: "Tools",
+      title: "Outils & Workflow",
       skills: [
         "Git",
         "GitHub",
+        "Postman",
         "Docker",
-        "Vercel",
-        "Postman"
+        "Vercel"
       ]
     },
     {
@@ -92,7 +95,7 @@ export default function Skills() {
         <div className="section-label">Compétences</div>
 
         <h2 className="section-title">
-          Stack & Technologies
+          Compétences techniques
         </h2>
       </motion.div>
 
@@ -125,23 +128,13 @@ export default function Skills() {
                 <motion.span
                   key={i}
                   className={`skill-tag ${
-                    skill === "React" ||
-                    skill === "Node.js" ||
-                    skill === "Express" ||
-                    skill === "NestJS" ||
-                    skill === "Django" ||
-                    skill === "MySQL" ||
-                    skill === "PostgreSQL" ||
-                    skill === "Python" ||
-                    skill === "Pandas" ||
-                    skill === "NumPy" ||
-                    skill === "Git" ||
-                    skill === "GitHub" ||
-                    skill === "Postman" ||
-                    skill === "Team Work" ||
-                    skill === "Communication" ||
-                    skill === "Problem Solving" ||
-                    skill === "Adaptability"
+                    [
+                      "Java", "Spring Boot", "Node.js", "Express",
+                      "NestJS", "REST API", "JWT Auth", "MySQL",
+                      "PostgreSQL", "TypeScript", "React", "Angular",
+                      "Python", "Power BI", "RAG", "Web Scraping",
+                      "Git", "GitHub", "Postman", "Docker",
+                    ].includes(skill)
                       ? "featured"
                       : ""
                   }`}

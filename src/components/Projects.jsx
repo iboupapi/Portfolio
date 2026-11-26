@@ -1,65 +1,81 @@
 import { motion } from "framer-motion";
 
+import workflowImg from "../assets/workflow-engine.svg";
+import hidayaImg from "../assets/Hidaya.webp";
 import ndoumbeImg from "../assets/Ndoumbe.webp";
 import cnImg from "../assets/plateformeCN.webp";
-import hidayaImg from "../assets/Hidaya.webp";
 import davidromaImg from "../assets/david.webp";
 import streamlitImg from "../assets/streamlit.webp";
 
 const projects = [
   {
     id: "01",
+    image: workflowImg,
+    title: "Workflow Engine",
+    type: "Moteur de validation · Ministère de la Fonction publique",
+    year: "2026",
+    context:
+      "Moteur de validation configurable, séparé de l'application métier, pour digitaliser et sécuriser les démarches administratives de l'État — de la conception au déploiement.",
+    did: [
+      "Backend Java 21 / Spring Boot, API REST documentée (OpenAPI/Swagger), JWT & Spring Security",
+      "PostgreSQL 17 : migrations Flyway, JSONB, workflows versionnés immuables, conflits gérés (verrous, 409)",
+      "Sécurité : SpEL en liste blanche, YAML durci, limitation de débit ; tests d'intégration JUnit 5",
+      "Interface React / TypeScript"
+    ],
+    tech: ["Java 21", "Spring Boot", "React", "TypeScript", "PostgreSQL", "JWT"],
+    github: null
+  },
+  {
+    id: "02",
+    image: hidayaImg,
+    title: "Hidaya",
+    type: "Plateforme audio spirituel",
+    year: "2025",
+    context:
+      "Plateforme d'écoute et de partage d'audios spirituels (enseignements, rappels, musique) : bibliothèque par catégories, albums publics/privés déblocables par code d'accès, panneau d'administration et notifications email.",
+    did: [
+      "Backend Node.js/Express, PostgreSQL + Prisma, stockage S3 (Cloudflare R2), cache Redis",
+      "Frontend React 18 + Vite, Tailwind CSS",
+      "Rôles utilisateurs, upload audio, statistiques admin",
+      "Notifications par email"
+    ],
+    tech: ["Node.js", "Express", "React", "PostgreSQL", "Prisma", "Redis"],
+    github: "https://github.com/iboupapi/Hidaya",
+    flip: true
+  },
+  {
+    id: "03",
     image: ndoumbeImg,
     title: "Ndoumbé",
     type: "Réseau Social · Bien-être & Santé",
     year: "2025",
     context:
-      "Concevoir une plateforme sociale communautaire dédiée au bien-être et à la santé au Sénégal — un espace où les utilisateurs publient, partagent et interagissent autour de ressources et conseils santé.",
+      "Application web de bien-être et de santé : un réseau social communautaire où les utilisateurs publient, partagent et interagissent autour de ressources et conseils santé.",
     did: [
-      "API REST complète : authentification, profils, publications et interactions",
-      "Frontend React responsive avec gestion d'état",
-      "Modélisation MySQL et requêtes optimisées",
-      "Sécurisation des endpoints avec JWT"
+      "API REST complète : authentification JWT, profils, publications et interactions",
+      "Gestion des utilisateurs et des publications — MySQL",
+      "Frontend responsive avec gestion d'état"
     ],
     tech: ["Node.js", "Express", "MySQL", "JWT", "React"],
     github: "https://github.com/iboupapi/ndoumbe"
   },
   {
-    id: "02",
+    id: "04",
     image: cnImg,
     title: "Plateforme CN",
     type: "Outil Collaboratif · UN-CHK",
     year: "2024",
     context:
-      "Outiller les étudiants en sciences de l'UN-CHK : une plateforme collaborative pour organiser les groupes de travail, partager des ressources et coordonner les projets académiques.",
+      "Outil collaboratif pour les étudiants des filières scientifiques de l'Université Numérique Cheikh Hamidou Kane : organisation des groupes de travail et coordination des projets académiques.",
     did: [
-      "API REST et authentification JWT",
-      "Gestion des groupes, des membres et des droits d'accès",
-      "Base de données MySQL",
-      "Interface web accessible sur mobile"
+      "API REST Node.js & Express, authentification JWT et gestion des groupes — MySQL"
     ],
-    tech: ["Node.js", "Express", "MySQL", "JWT", "React"],
-    github: null
+    tech: ["Node.js", "Express", "MySQL", "JWT"],
+    github: null,
+    flip: true
   },
   {
-    id: "03",
-    image: hidayaImg,
-    title: "Hidaya",
-    type: "Plateforme Podcast Spirituel",
-    year: "2024",
-    context:
-      "Donner vie à une plateforme de podcasts et de contenu spirituel : catalogue consultable, lecture audio fluide et expérience immersive pensée pour le web.",
-    did: [
-      "Streaming audio directement dans le navigateur",
-      "Catalogue de podcasts et gestion de contenu",
-      "Authentification et suivi de lecture",
-      "Design responsive et soigné"
-    ],
-    tech: ["Node.js", "React", "MySQL"],
-    github: "https://github.com/iboupapi/Hidaya"
-  },
-  {
-    id: "04",
+    id: "05",
     image: davidromaImg,
     title: "David Roma",
     type: "Site Vitrine · Projet Client",
@@ -76,7 +92,7 @@ const projects = [
     live: "https://david-roma.vercel.app/"
   },
   {
-    id: "05",
+    id: "06",
     image: streamlitImg,
     title: "Offres Emploi Sénégal",
     type: "Projet Data Analytics",

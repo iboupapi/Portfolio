@@ -7,18 +7,18 @@ import Experience from "./components/Experience";
 import Certifications from "./components/Certifications";
 import Languages from "./components/Languages";
 import Contact from "./components/Contact";
-import Cursor from "./components/Cursor";
 import Footer from "./components/Footer";
+import usePortfolioEffects from "./hooks/usePortfolioEffects";
 
 function App() {
+  usePortfolioEffects();
+
   return (
     <>
       <div className="grid-bg"></div>
       <div className="orb orb-1"></div>
       <div className="orb orb-2"></div>
       <div className="orb orb-3"></div>
-
-      <Cursor />
 
       <Navbar />
 
