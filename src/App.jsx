@@ -8,6 +8,7 @@ import Certifications from "./components/Certifications";
 import Languages from "./components/Languages";
 import Contact from "./components/Contact";
 import Cursor from "./components/Cursor";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -31,6 +32,8 @@ function App() {
         <Languages />
         <Contact />
       </main>
+
+      <Footer />
     </>
   );
 }

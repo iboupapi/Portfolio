@@ -82,6 +82,15 @@ export default function Certifications() {
           <div className="cert-date">
             Mai 2025
           </div>
+
+          <a
+            className="cert-verify"
+            href="/Cerificats/Certificat_Python.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Voir le certificat →
+          </a>
         </div>
 
         {/* FORCE-N — Informatique */}
@@ -114,6 +123,15 @@ export default function Certifications() {
           <div className="cert-date">
             —
           </div>
+
+          <a
+            className="cert-verify"
+            href="/Cerificats/Certificat%20Informatique%20et%20internet.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Voir le certificat →
+          </a>
         </div>
 
         {/* Communication */}
@@ -148,6 +166,15 @@ export default function Certifications() {
           <div className="cert-date">
             12 octobre 2024 · 6h de formation
           </div>
+
+          <a
+            className="cert-verify"
+            href="/Cerificats/Certificat_Communication.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Voir le certificat →
+          </a>
         </div>
 
         {/* Ethique */}
@@ -182,14 +209,64 @@ export default function Certifications() {
           <div className="cert-date">
             28 avril 2026 · 6h de formation
           </div>
+
+          <a
+            className="cert-verify"
+            href="/Cerificats/Certificat_Ethique_Travail.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Voir le certificat →
+          </a>
+        </div>
+
+        {/* GAP — Global Ambassadors Program */}
+        <div className="cert-card reveal">
+          <div className="cert-type soft">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth={2}
+            >
+              <circle cx="12" cy="8" r="6" />
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+            </svg>
+
+            Programme
+          </div>
+
+          <div className="cert-title">
+            Global Ambassadors Program (GAP)
+          </div>
+
+          <div className="cert-issuer">
+            Bakeli School of Technology · Amadou Diallo Foundation
+          </div>
+
+          <div className="cert-date">
+            Février – Mai 2026
+          </div>
+
+          <a
+            className="cert-verify"
+            href="/Cerificats/attestation%20GAP.pdf"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Voir l'attestation →
+          </a>
         </div>
 
         {/* Stat card */}
         <div
           className="cert-card reveal"
           style={{
-            background: "rgba(0,229,255,0.03)",
-            borderColor: "rgba(0,229,255,0.1)",
+            background: "rgba(37,99,235,0.04)",
+            borderColor: "rgba(37,99,235,0.15)",
             justifyContent: "center",
             alignItems: "center",
             textAlign: "center",
@@ -204,7 +281,7 @@ export default function Certifications() {
               lineHeight: 1,
             }}
           >
-            5
+            6
           </div>
 
           <div
@@ -237,7 +314,7 @@ export default function Certifications() {
               color: "var(--text-dim)",
             }}
           >
-            3 Tech · 2 Soft Skills
+            3 Tech · 2 Soft Skills · 1 Programme
           </div>
         </div>
 

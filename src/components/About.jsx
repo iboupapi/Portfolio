@@ -59,7 +59,7 @@ export default function About() {
             <div className="about-stats">
 
               <div className="stat-card">
-                <div className="stat-num">5+</div>
+                <div className="stat-num">5</div>
                 <div className="stat-label">
                   Projets livrés
                 </div>
@@ -73,16 +73,16 @@ export default function About() {
               </div>
 
               <div className="stat-card">
-                <div className="stat-num">3+</div>
+                <div className="stat-num">2</div>
                 <div className="stat-label">
-                  Années de code
+                  Années d'expérience
                 </div>
               </div>
 
               <div className="stat-card">
-                <div className="stat-num">5</div>
+                <div className="stat-num">3</div>
                 <div className="stat-label">
-                  Certifications obtenues
+                  Expériences pro
                 </div>
               </div>
 
